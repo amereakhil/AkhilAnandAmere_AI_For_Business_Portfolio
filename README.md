@@ -15,6 +15,7 @@ Across this course I learned the complete machine learning workflow, from unders
 - Text processing for NLP (tokenization, vectorization, text classification)<br>
 - Data visualization using Matplotlib and Seaborn<br>
 <br>
+
 **How these projects prepare me for real-world ML tasks:**<br>
 These projects gave me hands-on experience with real datasets and the practical decisions data scientists make every day: choosing the right model, preventing overfitting, tuning performance and explaining results in a way a business can act on. I am now able to take a raw dataset through to a working, evaluated model and clearly communicate what the results mean.<br>
 <br>
